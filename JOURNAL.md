@@ -1,10 +1,16 @@
 # Journal
-# 7/13/26 - Dividers With Curved Guide Rails
+# 7/23/26 - Gt2 Pully System(2hr 21m)
+I have finished the motor mount, NEMA 17 and screws. My next action that needs to be taken is to add the pulley idler on the other side.
+![Motor mount](images/Motor_mount.png)
+# 7/24/26 - Minor Problems(3hr 3m)
+Today I fixed minor problems with the platform. This includes changing the sketch of screw holes, so that they would comply with the heat inserts that I will be using. I also fixed the curved divider rail so it goes over the bin to allow for the platform to dump the items right over the bin instead of being off centered. 
+![Minor promblem fixes with platform](images/Minor_fixes_platform.png)
+# 7/13/26 - Dividers With Curved Guide Rails(5hr 3m)
 Today I finished the dividers with holders on them to hold the guide rails. The reason I have guide rails in the dividers is because it allows form the platform links to slide into them and slide out easily. This movement allows the links to open or close the platform. 
 ![View with divider guide rails](images/2026-07-13_Side_section_view_with_enhanced_divider_guide_rails.png)
 ![Platform dividers from a top view](images/2026-07-13_platform_dividers.png)
 ![Curved divider guide rail in action](images/2026-07-13_Enhanced_divider_guide_rails.png)
-# 7/11/26 - Updated Sliders(Platform Movers)
+# 7/11/26 - Updated Sliders(Platform Movers)(9hr 6m)
 Today I worked on adding two carriages on each linear rail slider, so the platform would be more rigid instead of one on each slider. This time around I also was able to make the carriages move the platform instead of being stuck in place. This really helped me realize how the final output of EcoSort would look like. My next task is to add dividers in between each trash can so I can get the platform links to move into the divider guide rails.
 ![EcoSort with two carriages](images/EcoSort_2026-07-11_with_two_carriages.png)
 # 7/9/26 - Platform Guides and Bearing Holders(5hr 44m)
