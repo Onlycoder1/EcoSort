@@ -1,4 +1,6 @@
 # Journal
+# 8/6/26 - Moving Mechanisms(11hr 37m)
+**Goal:** My goal is to make a autonomous waste classifying trash can. **Status:** I have finished about 70% of the CAD. **Progress:** I have finished the motor pulley completely for the side to side movement of the platform.** To Do:** I have to work on the platform mechanism to allow the item to drop through the platform.
 # 7/23/26 - Gt2 Pully System(2hr 21m)
 I have finished the motor mount, NEMA 17 and screws. My next action that needs to be taken is to add the pulley idler on the other side.
 ![Motor mount](images/Motor_mount.png)
