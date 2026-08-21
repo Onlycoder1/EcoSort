@@ -1,6 +1,15 @@
 # Journal
+# 8/12/26 - Dataset Collection Setup(7hr 9m)
+## Platform With the Dual Pullies
+**Status:** I have added another pulley on the other side of the platform so that the GT2 pulley will have enough tension to move the platform. **Next steps:** I need to add a GT2 pulley mount to connect to the panel in order to open the platform.
+ ![Platform with the dual pullies](images/Isometric_view_of_platform_with_dual_pullies.png)
+## Dataset Collection Setup
+**Goal:** To make a dataset with the constants in mind(camera height, camera angle, and camera placement). **Status:** I have almost completed all of the cad except the phone holder.
+
+ ![Top view of the dataset collection setup](images/Top_view_of_setup_2026-08-20.png)
+![Basic setup without walls](images/Basic_setup_without_walls.png)
 # 8/6/26 - Moving Mechanisms(11hr 37m)
-**Goal:** My goal is to make a autonomous waste classifying trash can. **Status:** I have finished about 70% of the CAD. **Progress:** I have finished the motor pulley completely for the side to side movement of the platform.** To Do:** I have to work on the platform mechanism to allow the item to drop through the platform.
+**Goal:** My goal is to make a autonomous waste classifying trash can. **Status:** I have finished about 70% of the CAD. **Progress:** I have finished the motor pulley completely for the side to side movement of the platform. **To Do:** I have to work on the platform mechanism to allow the item to drop through the platform.
 # 7/23/26 - Gt2 Pully System(2hr 21m)
 I have finished the motor mount, NEMA 17 and screws. My next action that needs to be taken is to add the pulley idler on the other side.
 ![Motor mount](images/Motor_mount.png)
