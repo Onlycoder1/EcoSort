@@ -14,5 +14,4 @@ This is where an idea was born, **EcoSort**. EcoSort is an automated sorting sys
 The project design is not finished yet. You can check my progress at [`JOURNAL.MD`](./JOURNAL.md).
 ## Images
 ![A rendering of full EcoSort at the moment](images/EcoSort_July_7_2026.png)
-![A rendering of moving linear slides EcoSort at the moment](images/Top_view_of_linked_platform.png)
-
+![Platform with the dual pullies](images/Isometric_view_of_platform_with_dual_pullies.png)
