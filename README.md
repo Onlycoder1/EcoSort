@@ -11,7 +11,8 @@ This is where an idea was born, **EcoSort**. EcoSort is an automated sorting sys
 **4.** Opens the platform opening to drop the item into the bin.
 **5.** Then the platform moves back to it's starting position ready to start again.
 ## Status 
-The project design is not finished yet. You can check my progress at [`JOURNAL.MD`](./JOURNAL.md).
+I have finished the bulk of the cad and I made a completed BOM for the project. I am in the process of making my own custom dataset for trash classification. The classes are trash, compost, recycling, and Ewaste/hazardous. My dataset will compose of sets of images for an item from 4 different angles each 90 degrees apart. The collection of the dataset is also automated with a motor to ensure quick and precise measurements also the camera height and camera angle will stay constant throughout the collection. In addition, this dataset will have LEDs that ensure for consistent lighting conditions. The files for the cad of the dataset collection will be posted here for others to use. This will make the dataset unique compared to current datasets that are publicly available.
+You can look more into my work if you go to [`JOURNAL.MD`](./JOURNAL.md).
 ## Images
 ![A rendering of full EcoSort at the moment](images/EcoSort_July_7_2026.png)
 ![Platform with the dual pullies](images/Isometric_view_of_platform_with_dual_pullies.png)
